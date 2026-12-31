@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swiftpin-ci"
+version = "1.0.0"
+description = "Check the Swift Package.resolved paths and pins a Git checkout will actually contain"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{name = "Abdallah Mosulhy"}]
+keywords = ["swiftpm", "xcode", "git", "lockfile", "ci"]
+
+[project.urls]
+Repository = "https://github.com/abdallah-mosulhy/swiftpin-ci"
+Issues = "https://github.com/abdallah-mosulhy/swiftpin-ci/issues"
+
+[project.scripts]
+swiftpin-ci = "swiftpin_ci:main"
+
+[tool.setuptools]
+py-modules = ["swiftpin_ci"]
+
+[tool.ruff]
+line-length = 105
