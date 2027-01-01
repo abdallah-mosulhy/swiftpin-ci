@@ -1,6 +1,10 @@
-# swiftpin-ci
+# SwiftPin CI · Xcode Cloud Package.resolved checks
 
 **Will a fresh checkout contain the `Package.resolved` your build expects?**
+
+[**Try the browser example ↗**](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#swiftpin-ci) · [Downloads](https://github.com/abdallah-mosulhy/swiftpin-ci/releases/latest) · No sign-in
+
+[![Notes.xcworkspace → Check tracked files → Locate missing pin](walkthrough.gif)](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#swiftpin-ci)
 
 You committed a lockfile. Xcode Cloud still says *a resolved file is required*. A Swift package at the repo root and an Xcode workspace can use different paths. Check the one in the error before changing how your build resolves dependencies.
 
@@ -97,3 +101,8 @@ Different versions can be intentional. Enable this policy only for builds meant 
 Run `python3 -m unittest -v` in this repository. Tests build disposable checkouts for ignored workspaces, case changes, staged deletions, merge conflicts and other states. No third-party Python dependencies are needed to run the tests.
 
 [Apple's CI guidance](https://developer.apple.com/documentation/xcode/making-dependencies-available-to-xcode-cloud) · [SwiftPM lockfile implementation](https://github.com/swiftlang/swift-package-manager/blob/main/Sources/PackageGraph/ResolvedPackagesStore.swift) · [Example of a missing workspace lockfile](https://github.com/wei18/Sudoku/issues/96)
+
+## Related tools
+
+- [Case Origin](https://github.com/abdallah-mosulhy/case-origin) — Trace a case-sensitive filename conflict back to a Git commit.
+- [Pathsolo](https://github.com/abdallah-mosulhy/pathsolo) — Find files that would stop triggering CI on their own.
